@@ -1,0 +1,10 @@
+[package]
+name = "Aegis"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rama = { version = "0.2", features = ["full"] }
+tokio = { version = "1.0", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
